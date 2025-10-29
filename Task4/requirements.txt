@@ -1,0 +1,9 @@
+aiogram
+langchain-core
+langchain-huggingface
+langchain-chroma
+langchain-openai
+openrouter
+chromadb
+sentence-transformers
+python-dotenv
