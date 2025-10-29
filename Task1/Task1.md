@@ -34,4 +34,4 @@
 * RAM: 36 GB
 * Storage: 500 GB SSD
 * GPU: 18
-* Использование: Chroma (CPU), sentence-transformers на CPU или облачные эмбеддинги, LLM — облачные.
+* Использование: Chroma (CPU), sentence-transformers(all-mpnet-base-v2), LLM — облачные.
