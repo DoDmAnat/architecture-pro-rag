@@ -6,13 +6,13 @@
   },
   "knowledge_base": {
     "documents": 31,
-    "chunks": 2798,
+    "chunks": 3028,
     "source": "../Task2/knowledge_base"
   },
   "processing": {
-    "duration_sec": 198.38,
-    "duration_min": 3.31,
-    "chunks_per_sec": 14.1
+    "duration_sec": 197.19,
+    "duration_min": 3.29,
+    "chunks_per_sec": 15.36
   },
   "vectorstore": {
     "engine": "ChromaDB",

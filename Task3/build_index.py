@@ -160,6 +160,11 @@ def main():
     print(f"⏱️ Время: {report['processing']['duration_min']} мин")
     print(f"⚡ Скорость: {report['processing']['chunks_per_sec']} чанков/сек")
 
+    # 📊 Модель: sentence-transformers/all-mpnet-base-v2
+    # 📚 Документов: 31
+    # 🧩 Чанков: 3028
+    # ⏱️ Время: 3.29 мин
+    # ⚡ Скорость: 15.36 чанков/сек
 
 if __name__ == "__main__":
     main()
