@@ -59,9 +59,8 @@ class RAGEngine:
         self.prompt = PromptTemplate(
             input_variables=["context", "question"],
             template=(
-                "You are an expert in a fantasy world.\n"
-                "Use the context below to answer the question clearly.\n\n"
-                "Context:\n{context}\n\nQuestion: {question}\nAnswer:"
+                'Ответь на вопрос {question} пользователя на основе {context}. '
+                'Если имена и события не сходятся с контекстом или вопрос не связан с ним, отвечай "Я не знаю" '
             )
         )
 
