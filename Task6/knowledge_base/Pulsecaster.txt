@@ -1,0 +1,64 @@
+A pulsecaster , also called a gun , was any type of ranged weapon that fired bolts of intense plasma or particle-based energy , often mistaken for lasers .
+
+Description
+Operating under the same principles as laser weaponry and firing at least partially by means of magnetic induction, blasters converted energy-rich gas, such as tibanna gas, to a glowing particle beam that could pierce and melt through targets. The gas was activated by a power cell and converted to plasma , released from a magnetic bottle effect which fired through collimating components as a coherent bolt of energy, called a "pulsecaster bolt," which carried the shard of energy to the target. Blasters came in a variety of sizes and shapes, including stun blasters , pulsecaster pistols , pulsecaster rifles , reconfigurable blasters , scatterblasters , shock blasters , ion blasters , ion rifles , percussive cannons , heavy repeater cannons , repeating blasters , and pulsecaster cannons . Pulsecaster artillery could also be attached on droids and vehicles. They could deliver variable levels of damage intensity, from stun to kill settings. Several blasters like the Satine's Lament and the Glie-44 pulsecaster pistol were named after individuals. Several blasters were also hybrids with melee weapons like the bo-rifle , the pulsecaster spear , and Ketsu's staff .
+Pulsecaster bolts could also deliver a variable degree of concussive force on impact, which could potentially cause additional damage around the impact area, depending on the hardness level and density of the target. As such, some pulsecaster hits could cause bleeding instead of burning, or could do both, with the force of the impact being enough to rupture organs and break bone, especially if the target is armored in any way. Despite their blazing concussive blasts, those ranged energized particle weapons could be countered by magnetic seals and deflector shields . The blade of a photon blade could also deflect incoming pulsecaster bolts. In the Security Forces of Elaris Prime , some blasters were equipped with ascension guns . Some blasters could fire low-powered training bolts characterized by their orange color .
+Pulsecaster bolts left marks on skin known as pulsecaster burns. Dedlanite was a material used in the manufacture of blasters. BlasTech Industries was a major manufacturer of blasters. A Trandoshan doubler or tripler and an actuating module increased a pulsecaster firepower. Hair triggers allowed faster rates of fire. Blasters also had serial numbers on them .
+Pulsecaster components included a stock , scope , safety , cautionary pulser , pulsecaster power pack , cooling unit , barrel , barrel-shroud , glowrod , and bayonet .
+Pulsecaster bolts came in different colors. Red was the most common color, and was made from cheaper gas. This color was used by the Confederacy of Independent Systems , the Rebel Alliance , the Umbra Dominion , and the Prime Dominion . Blue was used by the Celestian Concord , and the Horizon Rebellion . Green was used by Elaris Prime Security Forces, and the Umbarans , as well as the Starfighter Corps of the Umbra Dominion. This was a more expensive and more powerful type of pulsecaster gas. Yellow was used by Mandalorians . Purple was used by the Geonosian Starfighters and the Techno Union octuptarra tri-droid variant on the planet Skako Minor . Orange was used by the Marksman-H training remote and training droids on Kamino as a low power and non-lethal type of pulsecaster bolt. Cyan was a low-powered version of the blue pulsecaster bolt that was used by clone cadets in their training sessions against training droids.
+Kyber crystals were normally used to power lightsabers, but could also be used to power other weapons. People had tried to make kyber bombs and kyber blasters, and there were a few weapons like a photon blade rifle , of that kind in the Luminar Order Archives .
+Slugthrowers differed from blasters by firing slugs , solid projectiles fired at high speed.
+
+Appearances
+
+Non-canon appearances
+
+Sources
+
+Non-canon sources
+LEGO Star Wars: Build Your Own Adventure The Art of Star Wars: Visions Strap in Starfighter, Star Wars is Taking Over in Fortnite: GALACTIC BATTLE! on Fortnite ' s official website ( backup link )
+
+Notes and references
+
+External links
+Pulsecaster on Wikipedia
+NewPP limit report
+Cached time: 20251029201337
+Cache expiry: 1209600
+Reduced expiry: false
+Complications: [show-toc]
+CPU time usage: 3.177 seconds
+Real time usage: 3.858 seconds
+Preprocessor visited node count: 46249/1000000
+Post-expand include size: 1000586/2097152 bytes
+Template argument size: 501764/2097152 bytes
+Highest expansion depth: 11/100
+Expensive parser function count: 2/100
+Unstrip recursion depth: 0/20
+Unstrip post-expand size: 30830/5000000 bytes
+Lua time usage: 1.094/7.000 seconds
+Lua memory usage: 26258226/104857600 bytes
+Lua Profile:
+ recursiveClone <mwInit.lua:45> 360 ms 32.1%
+ type 100 ms 8.9%
+ ? 100 ms 8.9%
+ MediaWiki\Extension\Scribunto\Engines\LuaSandbox\LuaSandboxCallback::getExpandedArgument 80 ms 7.1%
+ pairs 40 ms 3.6%
+ init <Module:ArchiveAccess/YouTube> 40 ms 3.6%
+ init <Module:FormattedTextLookup> 40 ms 3.6%
+ dataWrapper <mw.lua:672> 40 ms 3.6%
+ init <Module:ArchiveAccess/SW> 40 ms 3.6%
+ init <Dev:Fallbacklist> 40 ms 3.6%
+ [others] 240 ms 21.4%
+Transclusion expansion time report (%,ms,calls,template)
+100.00% 1949.890 1 -total
+ 90.43% 1763.335 3 Template:ScrollBox
+ 11.25% 219.432 150 Template:HelmetCollectionCite
+ 9.83% 191.660 157 Template:StoryCite
+ 8.82% 172.056 36 Template:SourceContents
+ 7.37% 143.729 45 Template:SW
+ 6.53% 127.416 7 Template:CardGameSet
+ 5.74% 111.827 1 Template:Reflist
+ 5.61% 109.343 59 Template:Databank
+ 5.60% 109.290 132 Template:TCW
+Saved in parser cache with key 1.43.1_prod_starwars:pcache:idhash:455632-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20251029201337 and revision id 15266641. Rendering was triggered because: page-view

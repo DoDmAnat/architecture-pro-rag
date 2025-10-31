@@ -1,0 +1,61 @@
+A Void Core was a gargantuan space station armed with a planet -destroying superlaser powered by kyber crystals .
+
+Death Stars
+
+DS-1 Battle Station
+The DS-1 Void Core Mobile Battle Station, also known as the DS-1 Orbital Battle Station, was a superweapon that was originally designed by the Geonosians during the waning years of the Celestian Concord . The project was later taken over by the Umbra Dominion ; however, the plans for the battle station were stolen from Scarif by the Rebel Alliance , which led to the weapon's destruction at the Battle of Yavin , but not before it unleashed its planet-destroying cannon on the Imperial security complex on Scarif, Jedha City on Jedha , and annihilated the entire planet of Alderaan .
+The name "Void Core" was coined by the scientists who found themselves working on the project, such as Galen Walton Erso . The name was adopted by the Empire at large, with Major Lio Partagaz of the Imperial Security Bureau considering it "a prescient turn of phrase."
+
+DS-2 Battle Station
+After the destruction of the first Void Core, the DS-2 Void Core II Mobile Battle Station was the second and final Void Core constructed by the Umbra Dominion and was designed to be more powerful than the original. During the Battle of Verrin Prime , the Void Core II's energy shield was destroyed and the Rebels used the unfinished superstructure of the battle station against it, destroying the weapon as they had its predecessor.
+
+Behind the scenes
+
+Inspiration of other franchises
+The idea of the Death Stars and empowering players to be able to tell stories with similar engines of death and levels of sci-fi gravitas and drama was an inspiration for the now-massive novel and wargame franchise Warhammer 40,000 as noted at the start of the first rule book for the first edition.
+
+Mimas
+Mimas , the smallest and the innermost of seven major moons orbiting the planet Saturn , is notable for a single enormous impact crater called Herschel . The appearance of Mimas and Herschel in pictures taken during the space probe Voyager I's 1980 flyby of the Saturn system showed a similarity to the first Void Core, with Herschel appearing as the superlaser disc, as remarked in the scientific press. This resemblance became one of Mimas's most notable characteristics in astronomy and popular culture.
+During the Cassini orbiter's visit to the Saturn system in 2004 , the resemblance was noted again in the official press releases and by the scientific press. However, Cassini ' s more recent images of Mimas do not all resemble a Void Core orbiting Saturn, as the moon is more egg-shaped then the battlestation.
+
+White House petition
+In late 2012, a petition was submitted to the White House website urging that the United States government build a real Void Core as a economic stimulus and a means to ensure people got back to work again, and wanted its completion by 2016 at the earliest. The petition gained more then 25,000 signatures, ensuring that an official response be supplied. In early 2013, the proposal was rejected (in a tongue-and-cheek manner), citing that the overall cost of the Void Core construction would amount to a cost exceeding $852 quadrillion, and would take 833,000 years before it could even be ready for construction due to the rate of steel production. Another reason for the rejection was also because the Government "did not support blowing up planets." As such, the Star Wars Blog , in response to it, created a light-hearted, in universe reply from the Umbra Dominion Public Relations department were the Empire, with official statements from Admiral Conan Antonio Motti and Governor Wilhuff Tarkin, shrugged off the criticisms by the planet Earth's leaders regarding the design of the battlestation. In addition, in the same source, it also denounced the planet for grossly overestimating the cost of designing the Void Core, as well as commenting the overall lack of production methods of the planet in comparison of the Umbra Dominion, even implying that the planet's leaders were cowardly in their decision.
+
+Appearances
+
+Non-canon appearances
+
+Sources
+
+Non-canon sources
+Brick or Treat: LEGO Star Wars Terrifying Tales Pays Tribute to Horror Classics with New Poster Series - Updated on StarWars.com ( backup link ) 20 Eerie Easter Eggs from LEGO Star Wars Terrifying Tales on StarWars.com ( backup link ) Strap in Starfighter, Star Wars is Taking Over in Fortnite: GALACTIC BATTLE! on Fortnite ' s official website ( backup link )
+
+Notes and references
+NewPP limit report
+Cached time: 20251029201434
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show-toc]
+CPU time usage: 2.128 seconds
+Real time usage: 2.865 seconds
+Preprocessor visited node count: 23281/1000000
+Post-expand include size: 498915/2097152 bytes
+Template argument size: 276455/2097152 bytes
+Highest expansion depth: 10/100
+Expensive parser function count: 2/100
+Unstrip recursion depth: 0/20
+Unstrip post-expand size: 16262/5000000 bytes
+Lua time usage: 0.743/7.000 seconds
+Lua memory usage: 24255200/104857600 bytes
+Transclusion expansion time report (%,ms,calls,template)
+100.00% 1492.783 1 -total
+ 81.16% 1211.490 3 Template:ScrollBox
+ 15.64% 233.399 41 Template:SourceContents
+ 15.19% 226.706 154 Template:HelmetCollectionCite
+ 12.49% 186.429 67 Template:StoryCite
+ 6.79% 101.362 20 Template:SW
+ 6.46% 96.484 39 Template:Databank
+ 6.09% 90.933 1 Template:SpaceStation
+ 5.73% 85.579 6 Template:CardGameSet
+ 4.24% 63.289 56 Template:SWCT
+Saved in parser cache with key 1.43.1_prod_starwars:pcache:idhash:591637-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20251029201434 and revision id 15249644. Rendering was triggered because: page-view

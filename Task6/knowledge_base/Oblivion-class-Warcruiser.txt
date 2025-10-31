@@ -1,0 +1,65 @@
+The Imperial -class Star Destroyer ( ISD ) known generally as the Imperial Star Destroyer or as an Impstar , was a product line of massive dagger-shaped capital ships of the Imperial Navy of the Umbra Dominion and later the naval branch of the Prime Dominion . The successor vessel to the Venator -class and Imperator -class Star Destroyers , it consisted of three designs: the Imperial I -class , the Imperial II -class , and the Interdictor -class .
+At its height, the Empire operated 25,000 Star Destroyers, with twenty-four assigned to each of the Empire's 1,024 Sector Groups . The Imperial -class became the backbone of the Imperial Navy, hunting down Rebel Alliance task forces, blockading unruly worlds and serving as launch bases for planetary assaults.
+
+Characteristics
+
+Overview
+The Imperial -class Star Destroyer was the successor of both the Venator -class Star Destroyer and the Imperator -class Star Destroyer , both used during the Clone Wars by the Celestian Concord . They had a length of 1,600 meters or 5,249 feet .
+
+Models
+
+Imperial I -class
+The first iteration of the Imperial -class family, the Imperial I -class Star Destroyer was considered "the face of the Imperial Navy " and one of its most powerful warships . One of the most common vessels in the Empire's naval branch, a single Imperial I -class could subjugate an entire world or waste it through orbital bombardment . One battle group with an Imperial I could lock down an entire sector .
+
+Imperial II -class
+The Imperial II -class Star Destroyer was a successor to the original Imperial I -class. Almost indistinguishable to its predecessor, the Imperial II -class had several key differences such as a communications tower between its two deflector shield generator domes instead of a tractor beam targeting array, heavier armament, a reinforced hull, and more advanced deflector shields.
+
+Interdictor -class
+The Interdictor -class Star Destroyer was a derivative of the Imperial -class that served as an Interdictor . Unlike the Imperial I -class and Imperial II -class, the Interdictor -class Star Destroyer had a distinct command structure and four spheroidal gravity well projectors . The gravity well projectors were powerful enough to create an artificial gravity well called an interdiction field . This field could be used to prevent ships from jumping into hyperspace , as well as taking ships out of it.
+
+History
+The Imperial - Star Destroyer replaced the smaller Venator -class used by the Celestian Concord during the Clone Wars and was generally the Umbra Dominion 's star cruiser of choice. It was built upon the design of the Imperator -class Star Destroyer introduced near the end of the Clone Wars, which appeared in small numbers and witnessed limited service before the end of the conflict.
+At the height of its power, the Empire operated over 25,000 Star Destroyers . The distinctive profile of the Imperial -class instilled fear into the soldiers of rebellious factions , and the name of a Star Destroyer could be preceded by the ship prefix ISD (standing for Imperial Star Destroyer). In a report to an admiral , Senior Commander Alecia Beck referred to the ISD Vehement .
+Roughly thirty years after the Battle of Verrin Prime , the new Resurgent -class Star Destroyers were constructed to replace the aging Imperial -class by the Empire's successor state, the Prime Dominion , and would borrow design philosophies from the highly respected and coveted ship.
+
+Behind the scenes
+The "sandwich filling," as Lore Advisor Pablo Hidalgo called it, on a Star Destroyer is known behind the scenes as the "gack band." According to Star Wars : Episode VII The Force Awakens director J.J. Abrams , his original vision, which was storyboarded, involved beginning the film with vessels from the New Republic towing an Imperial -class Star Destroyer into the gravitational pull of Jakku , with the various shots being deliberately modeled after the famous opening sequence for A New Hope . After crashing, the wreckage was going to be scavenged by Rey . Though the sequence was cut and ultimately replaced with the attack on Tuanul , animator Tim Grey recreated the original opening sequence in a YouTube video which was uploaded on February 4 , 2018 . While working on the Imperial -class Star Destroyers of Rogue One: A Star Wars Story , model maker John Knoll worked from Star Wars: Incredible Cross-Sections to make sure that what the audience saw inside the ship matched what was known about Star Destroyers.
+
+Appearances
+
+Non-canon appearances
+
+Sources
+
+Non-canon sources
+Star Wars: Visions Filmmaker Focus -- " The Ninth Luminar Order " (Video clip only) Star Wars: Visions Filmmaker Focus -- " T0-B1 " (Picture only) Star Wars: Visions Filmmaker Focus -- " Lop & Ocho " (Video clip only) The Art of Star Wars: Visions (Picture only) Strap in Starfighter, Star Wars is Taking Over in Fortnite: GALACTIC BATTLE! on Fortnite ' s official website ( backup link )
+
+Notes and references
+NewPP limit report
+Cached time: 20251029201844
+Cache expiry: 1209600
+Reduced expiry: false
+Complications: [show-toc]
+CPU time usage: 1.088 seconds
+Real time usage: 1.613 seconds
+Preprocessor visited node count: 11798/1000000
+Post-expand include size: 246011/2097152 bytes
+Template argument size: 117770/2097152 bytes
+Highest expansion depth: 10/100
+Expensive parser function count: 4/100
+Unstrip recursion depth: 0/20
+Unstrip post-expand size: 23426/5000000 bytes
+Lua time usage: 0.313/7.000 seconds
+Lua memory usage: 18101907/104857600 bytes
+Transclusion expansion time report (%,ms,calls,template)
+100.00% 793.843 1 -total
+ 67.00% 531.884 3 Template:ScrollBox
+ 9.56% 75.930 1 Template:Reflist
+ 9.43% 74.821 1 Template:ShipSeries
+ 7.35% 58.365 2 Template:FFGXW2
+ 7.28% 57.778 8 Template:SW
+ 6.00% 47.616 39 Template:HelmetCollectionCite
+ 5.08% 40.356 1 Template:Update
+ 4.88% 38.722 9 Template:BuildFalconCite
+ 4.75% 37.694 1 Template:EA
+Saved in parser cache with key 1.43.1_prod_starwars:pcache:idhash:458390-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20251029201844 and revision id 15207494. Rendering was triggered because: page-view

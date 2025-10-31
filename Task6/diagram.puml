@@ -1,0 +1,43 @@
+@startuml
+skinparam componentStyle uml2
+
+title Архитектура построения векторного индекса для RAG
+
+cloud "Источники данных" as DataSources {
+  [Файлы знаний] as KnowledgeFiles
+  [SQL/NoSQL базы] as DBSources
+  [API внешних сервисов] as ApiSources
+}
+
+component "Модуль индексации\n(Python)" as IndexModule {
+  [Обработчик данных] as DataProcessor
+  [Разделитель на чанки] as ChunkSplitter
+  [Генератор эмбеддингов] as EmbeddingBuilder
+}
+
+database "Векторное хранилище\n(Chroma)" as VectorStorage
+database "База логов" as LogStorage
+
+node "Сервер индексации" as IndexServer {
+  [Планировщик задач (Cron)] as Scheduler
+}
+
+KnowledgeFiles --> DataProcessor
+DBSources --> DataProcessor
+ApiSources --> DataProcessor
+
+DataProcessor --> ChunkSplitter : Очистка и подготовка текста
+ChunkSplitter --> EmbeddingBuilder : Чанки для векторизации
+EmbeddingBuilder --> VectorStorage : Эмбеддинги и метаданные
+
+IndexModule --> LogStorage : Запись статистики и событий
+
+Scheduler --> IndexModule : Периодический запуск обновления индекса
+
+note right of Scheduler
+  Периодический перезапуск
+  процедуры обновления базы
+  знаний и пересоздания эмбеддингов
+end note
+
+@enduml
