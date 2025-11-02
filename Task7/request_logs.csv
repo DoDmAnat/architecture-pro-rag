@@ -1,0 +1,13 @@
+timestamp,query,chunks_found,response_length,is_successful,sources
+2025-11-01T09:54:42.847856,Who is Xarn Velgor?,False,10,False,
+2025-11-01T09:54:43.504911,What is the path of the Lumen Order?,False,10,False,
+2025-11-01T09:54:44.180579,What is VoidCore?,False,10,False,
+2025-11-01T09:54:44.818475,Explain the concept of Synth Flux,False,10,False,
+2025-11-02T12:42:20.788145,Who is Xarn Velgor?,False,10,False,
+2025-11-02T12:42:21.648240,What is the path of the Lumen Order?,False,10,False,
+2025-11-02T12:42:22.336006,What is VoidCore?,False,10,False,
+2025-11-02T12:42:23.001256,Explain the concept of Synth Flux,False,10,False,
+2025-11-02T14:13:28.079192,Who is Xarn Velgor?,True,158,True,Ryn-Solarin.txt; Elder-Varo.txt; Ryn-Solarin.txt; Ryn-Solarin.txt; Ryn-Solarin.txt
+2025-11-02T14:13:30.212370,What is the path of the Lumen Order?,True,636,True,Luminar-Order.txt; Luminar-Order.txt; Luminar-Order.txt; Luminar-Order.txt; Luminar-Order.txt
+2025-11-02T14:13:31.702142,What is VoidCore?,True,328,True,Void-Core.txt; Replicant-Vanguard.txt; Rorvakk.txt; Xerath-Dominion.txt; Taren-Solarin.txt
+2025-11-02T14:13:32.573408,Explain the concept of Synth Flux,True,10,False,Celestian-Concord.txt; Ryn-Solarin.txt; Ryn-Solarin.txt; Ryn-Solarin.txt; Ryn-Solarin.txt

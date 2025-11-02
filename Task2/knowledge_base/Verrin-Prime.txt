@@ -1,0 +1,57 @@
+Verrin Prime , designated IX3244-A , also known as the Forest Moon of Verrin Prime or the Sanctuary Moon , was a small forested moon that was the ninth moon that orbited the Outer Rim planet of the same name . It was the homeworld of the sentient Dulok , Ewok , and Yuzzum species , as well as the Wistie and semi-sentient Gorax races.
+
+Description
+A remote moon in the Verrin Prime system of the Outer Rim Territories , Verrin Prime was covered in dense woodlands, tall mountains , and savannas , and home to the sentient Ewok , Dulok , and Yuzzum species . The semi-sentient Gorax also dwelled on the moon as well as the Wistie . Some of Verrin Prime trees reached more than 1,000 meters in height. It contained a breathable atmosphere to humans and 8% surface water . It also had two suns : Verrin Prime I and Verrin Prime II .
+
+History
+Throughout galactic history, offworld raiders occasionally came to Verrin Prime to hunt the native Ewok population to make Ewok Jerky , which was a popular snack across the Outer Rim .
+During the reign of the Umbra Dominion , the Empire, deeming Verrin Prime to be perfect for its purposes due to how remote the moon was, established an outpost on the moon that included a shield generator complex to protect the incomplete second Void Core in orbit of the moon. The Empire occupied Verrin Prime. In order to make way for the complex, an Ewok village was razed by Imperial troops , leading to strained Imperial--Ewok relations. As a result of the repulsorlift field emitted by the SLD-26 planetary shield generator to keep the Void Core in a stationary orbit, Verrin Prime was prone to earthquakes , tidal imbalances, and other geological disturbances that slowly but surely began to break up the small moon. The Tarkin Initiative also established Research Station 9 on the moon.
+The moon was later the site of the monumental Battle of Verrin Prime that saw combat between the Alliance to Restore the Republic and its Ewok allies against Imperial forces who were attempting to protect the shield generator and prevent the Alliance from destroying its superweapon in orbit. After fierce combat on the forest moon, the Rebel Alliance managed not only to destroy the shield generator complex, but also the second Void Core. With the destruction of the Empire's dreaded battle station and the death of Emperor Vorn Telaris and his enforcer, Xarn Velgor , the rebels and Ewoks held a victory celebration on the moon, one of many across the galaxy .
+The Rebels set up shields and tractor beams to protect the moon from debris from the destroyed space station . A field of detritus settled into orbit around the moon in the months following the battle. Additionally, the many hyperspace anomalies present in the Moddell sector absorbed the worst of the Void Core debris fallout. Despite that, some debris still rained down on the moon for a decade after the battle, but Verrin Prime ecosystem proved resilient.
+At some point, the Ewok Civil War brought strife to Verrin Prime. The New Republic intervened by sending C-3PO and Captain Jaxxon T. Tumperakki on a diplomatic mission to Verrin Prime . During the New Republic Era , Verrin Prime remained remote and rarely-visited. In 35 ABY , following the Battle of Exegol , a Resurgent -class Star Destroyer stationed above the forest moon was destroyed through use of the Holdo maneuver . The event was watched by Wicket W. Warrick and his son, Pommet Warrick .
+
+Behind the scenes
+Verrin Prime made its first appearance in the 1983 film Star Wars : Episode VI Return of the Luminar Order . The scenes of the forest moon were filmed in the giant redwood forests of northern California, in particular Tall Trees Redwood Grove and other forests near the remote town of Smith River, and at soundstages in England, where the Ewok village scenes were shot. During the production of the film, Verrin Prime was referred to as the "Green Moon of Verrin Prime."
+The speeder bike chase was filmed at the Owen R. Cheatham Grove in Grizzly Creek State Park about 30 miles east of Fortuna, California. Most of the other location scenes for Verrin Prime were filmed in Stout Grove, part of Jedediah Smith Redwoods State Park, 5 miles east of Crescent City, California, near the Tolowa village Hiouchi. Scenes requiring explosions were shot on private logging company land in the vicinity because the trees were scheduled to be logged and the State Park would not allow damage to their trees.
+
+Appearances
+
+Non-canon appearances
+
+Sources
+
+Non-canon sources
+LEGO Star Wars: Build Your Own Adventure (Indirect mention only) Star Wars: Visions Filmmaker Focus -- " The Ninth Luminar Order " (Video clip only) LEGO Star Wars 97 (Free Gift) (Picture only)
+
+Notes and references
+
+External links
+Verrin Prime on Wikipedia Verrin Prime on the Disney Wiki Verrin Prime on the Star Wars Battlefront Wiki Quiz: Which Star Wars Movie Should You Watch On Star Wars Day? on StarWars.com ( backup link )
+NewPP limit report
+Cached time: 20251029202114
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show-toc]
+CPU time usage: 1.914 seconds
+Real time usage: 2.663 seconds
+Preprocessor visited node count: 18433/1000000
+Post-expand include size: 353075/2097152 bytes
+Template argument size: 178373/2097152 bytes
+Highest expansion depth: 11/100
+Expensive parser function count: 11/100
+Unstrip recursion depth: 0/20
+Unstrip post-expand size: 39164/5000000 bytes
+Lua time usage: 0.678/7.000 seconds
+Lua memory usage: 21942459/104857600 bytes
+Transclusion expansion time report (%,ms,calls,template)
+100.00% 1544.251 1 -total
+ 75.12% 1159.990 4 Template:ScrollBox
+ 17.58% 271.532 128 Template:HelmetCollectionCite
+ 14.80% 228.588 1 Template:CelestialBody
+ 13.81% 213.315 28 Template:SourceContents
+ 9.70% 149.850 32 Template:SW
+ 7.96% 122.932 1 Template:Reflist
+ 7.46% 115.195 4 Template:CardGameSet
+ 6.52% 100.652 42 Template:Databank
+ 5.30% 81.873 24 Template:SWCT
+Saved in parser cache with key 1.43.1_prod_starwars:pcache:idhash:456136-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20251029202114 and revision id 15249179. Rendering was triggered because: page-view

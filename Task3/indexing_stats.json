@@ -1,0 +1,21 @@
+{
+  "embedding_model": {
+    "name": "sentence-transformers/all-mpnet-base-v2",
+    "repo": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+    "vector_size": 768
+  },
+  "knowledge_base": {
+    "documents": 31,
+    "chunks": 3028,
+    "source": "../Task2/knowledge_base"
+  },
+  "processing": {
+    "duration_sec": 197.19,
+    "duration_min": 3.29,
+    "chunks_per_sec": 15.36
+  },
+  "vectorstore": {
+    "engine": "ChromaDB",
+    "path": "chroma_db"
+  }
+}
